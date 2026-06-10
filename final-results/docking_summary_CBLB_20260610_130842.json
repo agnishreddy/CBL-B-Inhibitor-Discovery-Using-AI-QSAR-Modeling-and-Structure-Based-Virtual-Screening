@@ -1,0 +1,49 @@
+{
+  "target_gene": "CBLB",
+  "target_name": "CBL-B",
+  "uniprot_accession": "Q13191",
+  "timestamp": "20260610_130842",
+  "receptor_source": "AlphaFold v6",
+  "docking_engine": "AutoDock Vina",
+  "pocket_domain": "TKBD (residues 45-279)",
+  "pocket_center": [
+    3.380375722543351,
+    -4.831494219653181,
+    -9.000312138728322
+  ],
+  "box_size": [
+    25,
+    25,
+    25
+  ],
+  "exhaustiveness": 16,
+  "total_ligands_docked": 13,
+  "total_poses_generated": 117,
+  "best_affinity": -6.82,
+  "best_ligand": "IMMUNO_CAND_002",
+  "num_strong_binders": 0,
+  "num_moderate_binders": 13,
+  "top_3_candidates": [
+    {
+      "rank": 1,
+      "molecule_id": "IMMUNO_CAND_002",
+      "affinity_kcal_mol": -6.82,
+      "binding_class": "Moderate",
+      "combined_score": 1.7037383523363654
+    },
+    {
+      "rank": 2,
+      "molecule_id": "DRUGLIKE_002",
+      "affinity_kcal_mol": -6.776,
+      "binding_class": "Moderate",
+      "combined_score": 1.6171380673428382
+    },
+    {
+      "rank": 3,
+      "molecule_id": "PTPN2_CAND_002",
+      "affinity_kcal_mol": -6.547,
+      "binding_class": "Moderate",
+      "combined_score": 1.1363520197090746
+    }
+  ]
+}
